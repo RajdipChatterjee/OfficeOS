@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="../OfficeOS.Api.Tests/OfficeOS.Api.Tests.csproj" />
-  <Project Path="OfficeOS.Api.csproj" />
-</Solution>
